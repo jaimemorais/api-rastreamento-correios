@@ -668,9 +668,9 @@ mongodb@~7.9:
     bson "^7.3.2"
     mongodb-connection-string-url "^7.0.2"
 
-mongoose@^9.13.4:
-  version "9.13.4"
-  resolved "https://registry.yarnpkg.com/mongoose/-/mongoose-9.13.4.tgz#d8e32f464c1680076bb2a24d5aaf5ced48d9b350"
+mongoose@^9.13.5:
+  version "9.13.5"
+  resolved "https://registry.yarnpkg.com/mongoose/-/mongoose-9.13.5.tgz#c161fa5584ffb6e9c118f52a085d2f2e671f35be"
   dependencies:
     "@standard-schema/spec" "^1.1.0"
     kareem "3.4.1"
